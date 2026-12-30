@@ -2,6 +2,9 @@
 
 Cyber Security Engineering | AI in Security | Threat Detection | AI Built Solutions
 
+Bsc. Cyber Security - Coventry University 
+Msc. Artificial Intelligence - University of Liverpool (In progress) 
+
 ## 🔭 Recent Projects
 
 ### LLM Ops
